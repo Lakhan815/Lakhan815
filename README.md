@@ -24,7 +24,8 @@ Can use React, Tailwind, Python
 - Cooking
 - Sleeping
 - Coding
-- Gaming  
+- Gaming
+- Music
 
 <!--
 **Lakhan815/Lakhan815** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
